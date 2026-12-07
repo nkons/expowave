@@ -1,0 +1,6 @@
+# Compiled classes (javac -d out)
+out/
+*.class
+
+# Simulation results
+*.csv

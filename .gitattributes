@@ -1,0 +1,7 @@
+# The original source and network files keep the line endings they were
+# written with: most have Windows (CRLF) line endings, one has Unix (LF)
+# ones. Never let git convert them.
+src/**      -text
+*.graph     -text
+
+*.png       binary
